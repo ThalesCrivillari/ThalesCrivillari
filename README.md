@@ -6,7 +6,9 @@ Statistics and Data Science student at UNICAMP, currently working as a data cons
 
 - **Languages:** Python, R, SQL
 - **Modeling:** multivariate analysis (PCA), count time series (PNAR), Bayesian time-varying models (Orbit/KTR), GMM, clustering, regression
-- **Tools:** Power BI, Pandas, NumPy, Scikit-learn, mclust
+- **Python libraries:** Pandas, NumPy, Scikit-learn, statsmodels, PyMC
+- **R packages:** Shiny, Leaflet, sf, mclust, ggplot2
+- **Other tools:** Power BI
 
 ## Projects
 
@@ -16,7 +18,7 @@ Statistics and Data Science student at UNICAMP, currently working as a data cons
 
 - [**Electoral Intelligence Dashboard — R/Shiny**](https://github.com/ThalesCrivillari/painel-inteligencia-eleitoral) — Interactive geospatial dashboard for the 645 municipalities of São Paulo: vote analysis, campaign management, parliamentary amendments and k-means clustering of municipalities into strategic personas. Built with Shiny, Leaflet and sf. [Live demo](https://thalescrivillari.shinyapps.io/painel-eleitoral-demo) with fictional data.
 
-- [**BTVC/KTR — Unemployment Forecasting**](https://github.com/ThalesCrivillari/Series-temporais-com-Modelo-Bayesiano-de-Coeficientes-Vari-veis-no-Tempo) — Bayesian time-varying coefficient model applied to US unemployment claims, using Uber's Orbit library. Academic project for ME607 (Time Series) at UNICAMP.
+- [**BTVC/KTR — Unemployment Forecasting**](https://github.com/ThalesCrivillari/bayesian-tvc-unemployment-forecasting) — Bayesian time-varying coefficient model applied to US unemployment claims, using Uber's Orbit library. Academic project for ME607 (Time Series) at UNICAMP.
 
 - [**Cotton Seed Price Forecasting — SARIMA**](https://github.com/ThalesCrivillari/serie-temporal-caroco-algodao) — Forecasting the monthly cottonseed price in Mato Grosso with a SARIMA model and intervention analysis.
 
