@@ -6,7 +6,9 @@ Statistics and Data Science student at UNICAMP, currently working as a data cons
 
 - **Languages:** Python, R, SQL
 - **Modeling:** multivariate analysis (PCA), count time series (PNAR), Bayesian time-varying models (Orbit/KTR), GMM, clustering, regression
-- **Tools:** Power BI, Pandas, NumPy, Scikit-learn, mclust
+- **Python libraries:** Pandas, NumPy, Scikit-learn, statsmodels, PyMC
+- **R packages:** Shiny, Leaflet, sf, mclust, ggplot2
+- **Other tools:** Power BI
 
 ## Projects
 
