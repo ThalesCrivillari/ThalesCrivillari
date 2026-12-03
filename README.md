@@ -5,11 +5,14 @@ Statistics and Data Science student at UNICAMP, currently working as a data cons
 ## What I work with
 
 - **Languages:** Python, R, SQL
-- **Modeling:** Bayesian time-varying models (Orbit/KTR), GMM, clustering, regression
+- **Modeling:** multivariate analysis (PCA), count time series (PNAR), Bayesian time-varying models (Orbit/KTR), GMM, clustering, regression
 - **Tools:** Power BI, Pandas, NumPy, Scikit-learn, mclust
 
 ## Projects
 
+- [**ENEM Before and After ChatGPT: PCA Read Through Angles**](https://github.com/ThalesCrivillari/enem-pca-before-after-chatgpt) — Principal component analysis of Brazil's national high school exam scores in 2,000 municipalities (2019–2025), reading every result as an angle, to test whether the essay–objective test structure changed after ChatGPT. Academic project for ME731 (Multivariate Analysis) at UNICAMP.
+
+- [**Poisson Network Autoregression for Dengue — PNAR**](https://github.com/ThalesCrivillari/pnar-dengue-campinas) — Count time series model for weekly dengue cases in the 20 municipalities of the Campinas Metropolitan Region, comparing four spatial networks and forecasting 2024. Academic project for ME731 (Multivariate Analysis) at UNICAMP.
 
 - [**Electoral Intelligence Dashboard — R/Shiny**](https://github.com/ThalesCrivillari/painel-inteligencia-eleitoral) — Interactive geospatial dashboard for the 645 municipalities of São Paulo: vote analysis, campaign management, parliamentary amendments and k-means clustering of municipalities into strategic personas. Built with Shiny, Leaflet and sf. [Live demo](https://thalescrivillari.shinyapps.io/painel-eleitoral-demo) with fictional data.
 
@@ -18,8 +21,6 @@ Statistics and Data Science student at UNICAMP, currently working as a data cons
 - [**Cotton Seed Price Forecasting — SARIMA**](https://github.com/ThalesCrivillari/serie-temporal-caroco-algodao) — Forecasting the monthly cottonseed price in Mato Grosso with a SARIMA model and intervention analysis.
 
 - [**Iris Clustering Comparison**](https://github.com/ThalesCrivillari/Clustering-the-Iris-Dataset-K-Means-Hierarchical-GMM) — K-Means, Hierarchical and GMM side by side, showing why probabilistic models handle overlapping clusters better (ARI: GMM 0.90 vs K-Means 0.62).
-
-- [**US Flight Delays — Interactive Map**](https://github.com/ThalesCrivillari/Atrasos-nos-EUA) — Interactive map of average flight delays by US airport, built for data exploration and communication.
 
 ## Contact
 
